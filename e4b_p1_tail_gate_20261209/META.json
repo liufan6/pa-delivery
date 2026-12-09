@@ -1,0 +1,7 @@
+{
+ "source": "Gate futures public candlesticks API (api.gateio.ws v4), contract BTC_USDT/ETH_USDT, interval 15m",
+ "window": "2026-11-28T00:00:00Z..2026-12-04T23:00:00Z",
+ "bars_per_coin": 669,
+ "lineage": "Gate (same lineage as Mac reflux2 baseline; overlap 153 bars/coin zero-diff verified vs reflux ref values 2026-12-09)",
+ "replaces": "e4b_p1_tail_20261209 OKX-sourced package (equivalence gate failed cross-exchange, n1ExPv2w7c13)"
+}
