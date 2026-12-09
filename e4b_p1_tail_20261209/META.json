@@ -1,0 +1,16 @@
+{
+ "BTC": {
+  "file": "BTC-USDT-SWAP_15m_p1tail_20261128_20261204.csv",
+  "rows": 669,
+  "first": "1795824000000",
+  "last": "1796425200000",
+  "sha256": "2f9ac50b428185bd7ddbdc0a101ad31b1128d50802e9db30c9df10375c97407f"
+ },
+ "ETH": {
+  "file": "ETH-USDT-SWAP_15m_p1tail_20261128_20261204.csv",
+  "rows": 669,
+  "first": "1795824000000",
+  "last": "1796425200000",
+  "sha256": "d8034639b0b8c48c7cdc5973382592cfc6ccc39c8dfbf71b4dd6cc03d2518458"
+ }
+}
